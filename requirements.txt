@@ -1,0 +1,14 @@
+# Core pipeline
+apache-airflow==2.9.2
+pandas==2.2.2
+pyarrow==16.1.0          # parquet support
+
+# Public dataset
+datasets==2.20.0          # Hugging Face datasets (AMI corpus)
+
+# Testing
+pytest==8.2.2
+
+# Optional: Snowflake connector (swap in for local parquet export)
+apache-airflow-providers-snowflake==5.3.1
+# snowflake-connector-python==3.10.1
